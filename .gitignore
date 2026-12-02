@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+build/
+.venv/
+.montado_por_monta_glare_tone

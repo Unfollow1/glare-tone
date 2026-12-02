@@ -1,0 +1,7 @@
+# Versões com que os resultados da monografia foram gerados (Python 3.12).
+# O scikit-image fica fixo: a segmentação em C++ confere a versão para sair igual à dele.
+numpy==2.5.2
+opencv-python==5.0.0.93
+scipy==1.18.1
+scikit-image==0.26.0
+Pillow==12.3.0
