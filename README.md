@@ -1,6 +1,6 @@
 # glare tone
 
-Converte uma fotografia em cenário de mangá em preto e branco: linha, retícula de pontos e preto sólido.
+Converte uma fotografia em cenário de quadrinho em preto e branco: linha, retícula de pontos e preto sólido.
 É um pipeline paramétrico, sem modelo generativo: cada decisão vem de um filtro, de um limiar ou de uma regra
 sobre a foto, e a mesma foto dá sempre a mesma imagem.
 
