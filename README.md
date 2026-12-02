@@ -36,6 +36,33 @@ devagar. A variável `TCC_IMPL=python` força o Python.
 | Preto sólido, retícula e composição | `src/tom_preto.py`, `src/preto.py` |
 | O pipeline inteiro, em ordem | `src/etapas.py` (`processa`) |
 
+## Atalhos da interface
+
+A monografia (Capítulo 6) descreve uma interface de ajuste local, em que o usuário seleciona áreas, troca tons, apaga e
+desenha linha e exporta o resultado em camadas, num arquivo PSD. O código dela ainda não está neste repositório. Os
+atalhos são os do Photoshop sempre que ele tem uma função equivalente.
+
+| Atalho | Função |
+|---|---|
+| W, Shift+W | varinha, mancha de tom |
+| L, Shift+L | laço poligonal, laço livre; com Shift, o laço poligonal prende o ângulo em múltiplos de 45° |
+| M, R | retângulo; R alterna entre pegar a área e pegar as regiões |
+| E, P, I, H | borracha, caneta, conta-gotas, mão (ou espaço segurado) |
+| Shift, Alt | somar à seleção, subtrair da seleção |
+| Ctrl+D, Ctrl+A, Ctrl+Shift+I | limpar, selecionar tudo, inverter a seleção |
+| Ctrl+E | expandir a seleção em 1 pixel |
+| Ctrl+Alt+R | refinar a seleção pelo GrabCut |
+| 0 a 4, A | classe de tom, do branco (0) ao preto (4); A volta ao tom automático |
+| X, [ e ] | caneta em preto ou em branco; espessura da caneta |
+| Shift+clique, Alt+clique | borracha em trecho reto a partir de uma âncora; borracha no traço inteiro |
+| Delete | apagar a linha dentro da seleção |
+| Ctrl+clique | na imagem, ir para a camada de cima naquele ponto; no nome, selecionar a camada |
+| / | travar a edição na camada ativa |
+| Ctrl+] e Ctrl+[ | subir e descer a camada ativa |
+| V, O | alternar cinzas e retícula; mostrar a foto por cima |
+| Ctrl+Z, Ctrl+Shift+Z | desfazer, refazer |
+| Ctrl+S, Ctrl+Alt+S | salvar as edições, exportar as camadas |
+
 ## Reprodutibilidade
 
 Os módulos são as mesmas funções que geraram os resultados da monografia, com os parâmetros finais. Nas 16 cenas
